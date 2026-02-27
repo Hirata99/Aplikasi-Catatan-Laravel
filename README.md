@@ -2,7 +2,7 @@
 
 Aplikasi manajemen catatan pribadi dibuat sebagai latihan Laravel selama 30 hari.
 
-## Fitur
+## Fitur - Fitur
 - Login & register pengguna
 - Tambah, edit, hapus catatan
 - Arsipkan catatan
