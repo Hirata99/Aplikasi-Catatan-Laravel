@@ -1,4 +1,4 @@
-# Aplikasi Catatan Pribadi - Belajar Laravel 30 Hari
+# Aplikasi Catatan Pribadi - Belajar Laravel
 
 Aplikasi manajemen catatan pribadi dibuat sebagai latihan Laravel selama 30 hari.
 
